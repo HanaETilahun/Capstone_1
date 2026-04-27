@@ -1,0 +1,145 @@
+sales_year,sales_month,State,monthly_revenue
+2022,1,Florida,48143.95
+2022,1,"South Carolina",9640.38
+2022,1,Texas,40857.20
+2022,2,Florida,46257.35
+2022,2,"South Carolina",9763.98
+2022,2,Texas,52729.22
+2022,3,Florida,53541.25
+2022,3,"South Carolina",8366.63
+2022,3,Texas,49214.95
+2022,4,Florida,49505.25
+2022,4,"South Carolina",8929.63
+2022,4,Texas,55229.25
+2022,5,Florida,58326.64
+2022,5,"South Carolina",5396.03
+2022,5,Texas,49696.98
+2022,6,Florida,48683.24
+2022,6,"South Carolina",7196.23
+2022,6,Texas,45208.26
+2022,7,Florida,57545.77
+2022,7,"South Carolina",13083.78
+2022,7,Texas,48308.66
+2022,8,Florida,48656.98
+2022,8,"South Carolina",8916.43
+2022,8,Texas,49641.33
+2022,9,Florida,42839.10
+2022,9,"South Carolina",8155.79
+2022,9,Texas,47977.04
+2022,10,Florida,49508.42
+2022,10,"South Carolina",10330.27
+2022,10,Texas,50543.10
+2022,11,Florida,44519.86
+2022,11,"South Carolina",8355.29
+2022,11,Texas,41402.48
+2022,12,Florida,50885.58
+2022,12,"South Carolina",8360.87
+2022,12,Texas,49055.84
+2023,1,Florida,70589.71
+2023,1,"South Carolina",13558.82
+2023,1,Texas,72298.63
+2023,2,Florida,74547.62
+2023,2,"South Carolina",14067.77
+2023,2,Texas,45399.37
+2023,3,Florida,71490.80
+2023,3,"South Carolina",13635.31
+2023,3,Texas,67468.76
+2023,4,Florida,71671.43
+2023,4,"South Carolina",9587.55
+2023,4,Texas,76712.34
+2023,5,Florida,76942.62
+2023,5,"South Carolina",10674.71
+2023,5,Texas,74059.48
+2023,6,Florida,75958.75
+2023,6,"South Carolina",9332.28
+2023,6,Texas,68340.04
+2023,7,Florida,74438.54
+2023,7,"South Carolina",10441.57
+2023,7,Texas,63941.07
+2023,8,Florida,71626.47
+2023,8,"South Carolina",12616.78
+2023,8,Texas,60700.57
+2023,9,Florida,86388.39
+2023,9,"South Carolina",10502.52
+2023,9,Texas,69674.13
+2023,10,Florida,76570.52
+2023,10,"South Carolina",18688.18
+2023,10,Texas,64725.08
+2023,11,Florida,81150.82
+2023,11,"South Carolina",10414.83
+2023,11,Texas,65553.06
+2023,12,Florida,85799.00
+2023,12,"South Carolina",12742.44
+2023,12,Texas,78994.26
+2024,1,Florida,83362.33
+2024,1,"South Carolina",15392.13
+2024,1,Texas,49824.16
+2024,2,Florida,65035.27
+2024,2,"South Carolina",13574.66
+2024,2,Texas,64549.05
+2024,3,Florida,73851.01
+2024,3,"South Carolina",9646.93
+2024,3,Texas,80723.94
+2024,4,Florida,74763.04
+2024,4,"South Carolina",10615.33
+2024,4,Texas,70047.88
+2024,5,Florida,78325.77
+2024,5,"South Carolina",9641.91
+2024,5,Texas,70733.08
+2024,6,Florida,72071.52
+2024,6,"South Carolina",10131.94
+2024,6,Texas,61548.03
+2024,7,Florida,71626.47
+2024,7,"South Carolina",12616.78
+2024,7,Texas,60700.57
+2024,8,Florida,90013.08
+2024,8,"South Carolina",10524.22
+2024,8,Texas,71514.05
+2024,9,Florida,72945.83
+2024,9,"South Carolina",18666.48
+2024,9,Texas,62885.16
+2024,10,Florida,83388.68
+2024,10,"South Carolina",10622.68
+2024,10,Texas,70341.95
+2024,11,Florida,83561.14
+2024,11,"South Carolina",12534.59
+2024,11,Texas,74205.37
+2024,12,Florida,70589.71
+2024,12,"South Carolina",13558.82
+2024,12,Texas,72298.63
+2025,1,Florida,118654.88
+2025,1,"South Carolina",20427.40
+2025,1,Texas,101046.12
+2025,2,Florida,105056.57
+2025,2,"South Carolina",16483.87
+2025,2,Texas,95007.06
+2025,3,Florida,108664.43
+2025,3,"South Carolina",19779.93
+2025,3,Texas,101490.54
+2025,4,Florida,117732.51
+2025,4,"South Carolina",19849.82
+2025,4,Texas,81348.63
+2025,5,Florida,125169.68
+2025,5,"South Carolina",15173.90
+2025,5,Texas,85801.23
+2025,6,Florida,101328.59
+2025,6,"South Carolina",15465.18
+2025,6,Texas,87182.86
+2025,7,Florida,137940.05
+2025,7,"South Carolina",21980.16
+2025,7,Texas,91246.68
+2025,8,Florida,129936.53
+2025,8,"South Carolina",34374.68
+2025,8,Texas,98630.93
+2025,9,Florida,106935.33
+2025,9,"South Carolina",16497.17
+2025,9,Texas,109065.94
+2025,10,Florida,188215.96
+2025,10,"South Carolina",27491.79
+2025,10,Texas,168955.72
+2025,11,Florida,133022.84
+2025,11,"South Carolina",18497.16
+2025,11,Texas,105400.74
+2025,12,Florida,122408.27
+2025,12,"South Carolina",22506.96
+2025,12,Texas,95570.59
