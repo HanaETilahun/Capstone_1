@@ -65,3 +65,6 @@ For lower-performing areas like South Carolina, targeted promotions and improved
 ## Conclusion
 
 This project demonstrates how SQL and Excel can be used together to analyze business data, identify trends, and support data-driven decision making.
+
+10 min vid 
+https://yearuptemp-my.sharepoint.com/:p:/g/personal/htilahun_my_yearupunited_org/IQAVfcqF7pOKSakwZTvH8806Ae9BS36C_BsGey4F6oC6c1A?e=1PyGW2
